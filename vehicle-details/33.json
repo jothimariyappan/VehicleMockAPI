@@ -1,0 +1,11 @@
+{
+  "id": 33,
+  "name": "Simple One",
+  "model": "4.5 kWh",
+  "battery": 39,
+  "range": 57,
+  "speed": 84,
+  "odometer": 5494,
+  "status": "OFFLINE",
+  "lastUpdated": "2026-12-06T01:09:00Z"
+}

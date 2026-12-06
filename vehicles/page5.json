@@ -1,0 +1,119 @@
+{
+  "pageNumber": 5,
+  "pageSize": 10,
+  "totalRecords": 50,
+  "totalPages": 5,
+  "hasNext": false,
+  "vehicles": [
+    {
+      "id": 41,
+      "name": "Simple One",
+      "model": "5 kWh",
+      "battery": 67,
+      "range": 111,
+      "speed": 80,
+      "odometer": 6508,
+      "status": "ONLINE",
+      "lastUpdated": "2026-12-05T22:53:00Z"
+    },
+    {
+      "id": 42,
+      "name": "Simple Dot One",
+      "model": "4.5 kWh",
+      "battery": 87,
+      "range": 126,
+      "speed": 0,
+      "odometer": 6686,
+      "status": "ONLINE",
+      "lastUpdated": "2026-12-05T22:36:00Z"
+    },
+    {
+      "id": 43,
+      "name": "Simple One",
+      "model": "3.7 kWh",
+      "battery": 31,
+      "range": 37,
+      "speed": 22,
+      "odometer": 6864,
+      "status": "OFFLINE",
+      "lastUpdated": "2026-12-05T22:19:00Z"
+    },
+    {
+      "id": 44,
+      "name": "Simple Dot One",
+      "model": "5 kWh",
+      "battery": 95,
+      "range": 157,
+      "speed": 0,
+      "odometer": 7042,
+      "status": "ONLINE",
+      "lastUpdated": "2026-12-05T22:02:00Z"
+    },
+    {
+      "id": 45,
+      "name": "Simple One",
+      "model": "4.5 kWh",
+      "battery": 9,
+      "range": 13,
+      "speed": 40,
+      "odometer": 7015,
+      "status": "OFFLINE",
+      "lastUpdated": "2026-12-05T21:45:00Z"
+    },
+    {
+      "id": 46,
+      "name": "Simple Dot One",
+      "model": "3.7 kWh",
+      "battery": 68,
+      "range": 80,
+      "speed": 49,
+      "odometer": 7193,
+      "status": "ONLINE",
+      "lastUpdated": "2026-12-05T21:28:00Z"
+    },
+    {
+      "id": 47,
+      "name": "Simple One",
+      "model": "5 kWh",
+      "battery": 46,
+      "range": 76,
+      "speed": 58,
+      "odometer": 7371,
+      "status": "ONLINE",
+      "lastUpdated": "2026-12-05T21:11:00Z"
+    },
+    {
+      "id": 48,
+      "name": "Simple Dot One",
+      "model": "4.5 kWh",
+      "battery": 100,
+      "range": 145,
+      "speed": 0,
+      "odometer": 7549,
+      "status": "OFFLINE",
+      "lastUpdated": "2026-12-05T20:54:00Z"
+    },
+    {
+      "id": 49,
+      "name": "Simple One",
+      "model": "3.7 kWh",
+      "battery": 22,
+      "range": 26,
+      "speed": 0,
+      "odometer": 7727,
+      "status": "ONLINE",
+      "lastUpdated": "2026-12-05T20:37:00Z"
+    },
+    {
+      "id": 50,
+      "name": "Simple Dot One",
+      "model": "5 kWh",
+      "battery": 63,
+      "range": 104,
+      "speed": 85,
+      "odometer": 7700,
+      "status": "OFFLINE",
+      "lastUpdated": "2026-12-05T20:20:00Z"
+    }
+  ]
+}

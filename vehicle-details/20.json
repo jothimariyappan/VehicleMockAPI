@@ -1,0 +1,11 @@
+{
+  "id": 20,
+  "name": "Simple Dot One",
+  "model": "5 kWh",
+  "battery": 61,
+  "range": 101,
+  "speed": 0,
+  "odometer": 3590,
+  "status": "OFFLINE",
+  "lastUpdated": "2026-12-06T04:50:00Z"
+}
