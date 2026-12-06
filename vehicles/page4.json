@@ -1,8 +1,9 @@
 {
-  "pageNumber": 4,
+  "page": 4,
   "pageSize": 10,
-  "totalRecords": 50,
+  "totalRecordsCount": 50,
   "totalPages": 5,
+  "hasPrevious": true,
   "hasNext": true,
   "vehicles": [
     {
@@ -14,18 +15,20 @@
       "speed": 66,
       "odometer": 5138,
       "status": "ONLINE",
-      "lastUpdated": "2026-12-06T01:43:00Z"
+      "lastUpdated": "2026-12-06T01:43:00Z",
+      "imageURL": "https://raw.githubusercontent.com/jothimariyappan/VehicleMockAPI/main/images/simpleone.png"
     },
     {
       "id": 32,
-      "name": "Simple Dot One",
+      "name": "Simple Ultra",
       "model": "5 kWh",
       "battery": 82,
       "range": 135,
       "speed": 0,
       "odometer": 5316,
       "status": "ONLINE",
-      "lastUpdated": "2026-12-06T01:26:00Z"
+      "lastUpdated": "2026-12-06T01:26:00Z",
+      "imageURL": "https://raw.githubusercontent.com/jothimariyappan/VehicleMockAPI/main/images/simpleultra.png"
     },
     {
       "id": 33,
@@ -36,18 +39,20 @@
       "speed": 84,
       "odometer": 5494,
       "status": "OFFLINE",
-      "lastUpdated": "2026-12-06T01:09:00Z"
+      "lastUpdated": "2026-12-06T01:09:00Z",
+      "imageURL": "https://raw.githubusercontent.com/jothimariyappan/VehicleMockAPI/main/images/simpleone.png"
     },
     {
       "id": 34,
-      "name": "Simple Dot One",
+      "name": "Simple Ultra",
       "model": "3.7 kWh",
       "battery": 90,
       "range": 106,
       "speed": 17,
       "odometer": 5672,
       "status": "ONLINE",
-      "lastUpdated": "2026-12-06T00:52:00Z"
+      "lastUpdated": "2026-12-06T00:52:00Z",
+      "imageURL": "https://raw.githubusercontent.com/jothimariyappan/VehicleMockAPI/main/images/simpleultra.png"
     },
     {
       "id": 35,
@@ -58,18 +63,20 @@
       "speed": 0,
       "odometer": 5645,
       "status": "OFFLINE",
-      "lastUpdated": "2026-12-06T00:35:00Z"
+      "lastUpdated": "2026-12-06T00:35:00Z",
+      "imageURL": "https://raw.githubusercontent.com/jothimariyappan/VehicleMockAPI/main/images/simpleone.png"
     },
     {
       "id": 36,
-      "name": "Simple Dot One",
+      "name": "Simple Ultra",
       "model": "4.5 kWh",
       "battery": 63,
       "range": 91,
       "speed": 0,
       "odometer": 5823,
       "status": "ONLINE",
-      "lastUpdated": "2026-12-06T00:18:00Z"
+      "lastUpdated": "2026-12-06T00:18:00Z",
+      "imageURL": "https://raw.githubusercontent.com/jothimariyappan/VehicleMockAPI/main/images/simpleultra.png"
     },
     {
       "id": 37,
@@ -80,18 +87,20 @@
       "speed": 44,
       "odometer": 6001,
       "status": "ONLINE",
-      "lastUpdated": "2026-12-06T00:01:00Z"
+      "lastUpdated": "2026-12-06T00:01:00Z",
+      "imageURL": "https://raw.githubusercontent.com/jothimariyappan/VehicleMockAPI/main/images/simpleone.png"
     },
     {
       "id": 38,
-      "name": "Simple Dot One",
+      "name": "Simple Ultra",
       "model": "5 kWh",
       "battery": 99,
       "range": 163,
       "speed": 53,
       "odometer": 6179,
       "status": "OFFLINE",
-      "lastUpdated": "2026-12-05T23:44:00Z"
+      "lastUpdated": "2026-12-05T23:44:00Z",
+      "imageURL": "https://raw.githubusercontent.com/jothimariyappan/VehicleMockAPI/main/images/simpleultra.png"
     },
     {
       "id": 39,
@@ -102,18 +111,20 @@
       "speed": 62,
       "odometer": 6357,
       "status": "ONLINE",
-      "lastUpdated": "2026-12-05T23:27:00Z"
+      "lastUpdated": "2026-12-05T23:27:00Z",
+      "imageURL": "https://raw.githubusercontent.com/jothimariyappan/VehicleMockAPI/main/images/simpleone.png"
     },
     {
       "id": 40,
-      "name": "Simple Dot One",
+      "name": "Simple Ultra",
       "model": "3.7 kWh",
       "battery": 58,
       "range": 68,
       "speed": 0,
       "odometer": 6330,
       "status": "OFFLINE",
-      "lastUpdated": "2026-12-05T23:10:00Z"
+      "lastUpdated": "2026-12-05T23:10:00Z",
+      "imageURL": "https://raw.githubusercontent.com/jothimariyappan/VehicleMockAPI/main/images/simpleultra.png"
     }
   ]
 }

@@ -7,5 +7,6 @@
   "speed": 58,
   "odometer": 7371,
   "status": "ONLINE",
-  "lastUpdated": "2026-12-05T21:11:00Z"
+  "lastUpdated": "2026-12-05T21:11:00Z",
+  "imageURL": "https://raw.githubusercontent.com/jothimariyappan/VehicleMockAPI/main/images/simpleone.png"
 }

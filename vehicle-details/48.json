@@ -1,11 +1,12 @@
 {
   "id": 48,
-  "name": "Simple Dot One",
+  "name": "Simple Ultra",
   "model": "4.5 kWh",
   "battery": 100,
   "range": 145,
   "speed": 0,
   "odometer": 7549,
   "status": "OFFLINE",
-  "lastUpdated": "2026-12-05T20:54:00Z"
+  "lastUpdated": "2026-12-05T20:54:00Z",
+  "imageURL": "https://raw.githubusercontent.com/jothimariyappan/VehicleMockAPI/main/images/simpleultra.png"
 }
